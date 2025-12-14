@@ -8,7 +8,7 @@ const StudentsPage: React.FC = () => {
 
   // State for Matric Camp Carousel
   const [matricCampIndex, setMatricCampIndex] = useState<number>(0);
-  const matricCampImages: string[] = Array.from({ length: 10 }, (_, i) => `/images/students/matric-camp/pic${i + 1}.jpg`);
+  const matricCampImages: string[] = Array.from({ length: 10 }, (_, i) => `/images/students/2026Camp/pic${i + 1}.jpg`);
 
   const nextSlide = (setIndex: React.Dispatch<React.SetStateAction<number>>, total: number) => {
     setIndex((prev) => (prev + 1) % total);
